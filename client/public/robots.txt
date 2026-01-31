@@ -1,0 +1,22 @@
+# robots.txt for Cricket Accessories Store
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://www.cricketstore.com/sitemap.xml
+
+# Disallow admin and private pages
+Disallow: /admin/
+Disallow: /api/
+Disallow: /checkout
+Disallow: /cart
+Disallow: /my-orders
+Disallow: /order-confirmation/
+
+# Allow product pages
+Allow: /products
+Allow: /category/
+Allow: /product/
+
+# Crawl delay (optional, adjust as needed)
+Crawl-delay: 1
